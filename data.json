@@ -97,43 +97,43 @@
   },
   "homeMeals": {
     "source": "Veckans Matsedel",
-    "status": "pending",
-    "note": "Hemmamatsedel för v.49 saknas ännu — be Veckans Matsedel om menyn.",
+    "status": "ok",
+    "note": "",
     "days": [
       {
         "date": "2026-11-30",
         "weekday": "Mån",
-        "meal": "Ingen planerad"
+        "meal": "Spaghetti med köttfärssås"
       },
       {
         "date": "2026-12-01",
         "weekday": "Tis",
-        "meal": "Ingen planerad"
+        "meal": "Fiskgratäng med sej och räkor, med potatismos"
       },
       {
         "date": "2026-12-02",
         "weekday": "Ons",
-        "meal": "Ingen planerad"
+        "meal": "Pitabröd med gyroskryddad kyckling, tzatziki och grönsaker"
       },
       {
         "date": "2026-12-03",
         "weekday": "Tor",
-        "meal": "Ingen planerad"
+        "meal": "Krämig tomatsoppa med grillade ostmackor"
       },
       {
         "date": "2026-12-04",
         "weekday": "Fre",
-        "meal": "Ingen planerad"
+        "meal": "Tacos"
       },
       {
         "date": "2026-12-05",
         "weekday": "Lör",
-        "meal": "Ingen planerad"
+        "meal": "Egen pizza"
       },
       {
         "date": "2026-12-06",
         "weekday": "Sön",
-        "meal": "Ingen planerad"
+        "meal": "Ugnsbakade revbensspjäll med klyftpotatis, majs och BBQ-sås"
       }
     ]
   },

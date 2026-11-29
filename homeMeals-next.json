@@ -1,41 +1,41 @@
 {
-  "week": 48,
-  "range": "23–29 nov 2026",
+  "week": 49,
+  "range": "30 nov–6 dec 2026",
   "meals": [
     {
       "day": "Mån",
-      "date": "2026-11-23",
-      "meal": "Korv stroganoff med ris"
+      "date": "2026-11-30",
+      "meal": "Spaghetti med köttfärssås"
     },
     {
       "day": "Tis",
-      "date": "2026-11-24",
-      "meal": "Krämig fiskgryta med lax, sej och räkor, med ris"
+      "date": "2026-12-01",
+      "meal": "Fiskgratäng med sej och räkor, med potatismos"
     },
     {
       "day": "Ons",
-      "date": "2026-11-25",
-      "meal": "Kyckling teriyaki med ris och broccoli"
+      "date": "2026-12-02",
+      "meal": "Pitabröd med gyroskryddad kyckling, tzatziki och grönsaker"
     },
     {
       "day": "Tor",
-      "date": "2026-11-26",
-      "meal": "Gnocchi med krämig tomatsås och salsiccia"
+      "date": "2026-12-03",
+      "meal": "Krämig tomatsoppa med grillade ostmackor"
     },
     {
       "day": "Fre",
-      "date": "2026-11-27",
+      "date": "2026-12-04",
       "meal": "Tacos"
     },
     {
       "day": "Lör",
-      "date": "2026-11-28",
+      "date": "2026-12-05",
       "meal": "Egen pizza"
     },
     {
       "day": "Sön",
-      "date": "2026-11-29",
-      "meal": "Helstekt fläskfilé med hasselbackspotatis och svampsås"
+      "date": "2026-12-06",
+      "meal": "Ugnsbakade revbensspjäll med klyftpotatis, majs och BBQ-sås"
     }
   ]
 }
