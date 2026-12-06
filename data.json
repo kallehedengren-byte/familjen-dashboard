@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:55:59+01:00",
+  "updated": "2026-12-06T11:28:14+01:00",
   "weekLabel": "v. 50 · 7–13 december 2026",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
@@ -21,7 +21,7 @@
     "lat": 59.05,
     "lon": 17.66,
     "source": "Open-Meteo",
-    "updated": "2026-12-06T10:55:59+01:00",
+    "updated": "2026-12-06T11:28:14+01:00",
     "days": [
       {
         "date": "2026-12-07",
@@ -141,7 +141,7 @@
     "status": "ok",
     "school": "Pershagens grundskola",
     "source": "skolmaten.se",
-    "fetchedAt": "2026-12-06T10:55:59+01:00",
+    "fetchedAt": "2026-12-06T11:28:14+01:00",
     "note": "Södertälje kommun · Pershagens grundskola (v.50).",
     "days": [
       {
@@ -264,7 +264,7 @@
   "spotPrice": {
     "area": "SE3",
     "source": "elprisetjustnu.se",
-    "updated": "2026-12-06T10:55:59+01:00",
+    "updated": "2026-12-06T11:28:14+01:00",
     "unit": "SEK/kWh",
     "today": {
       "date": "2026-12-06",
@@ -453,7 +453,7 @@
           "max": 1.69085
         }
       ],
-      "current": 1.5284075
+      "current": 1.5387974999999998
     },
     "tomorrow": {
       "date": "2026-12-07",
