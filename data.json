@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04T06:51:58+01:00",
-  "weekLabel": "v. 49 · 30 november–6 december 2026",
-  "weekStart": "2026-11-30",
-  "weekEnd": "2026-12-06",
+  "updated": "2026-12-06T10:55:59+01:00",
+  "weekLabel": "v. 50 · 7–13 december 2026",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-13",
   "timezone": "Europe/Stockholm",
   "family": [
     "Kalle",
@@ -12,82 +12,82 @@
     "Maj"
   ],
   "today": {
-    "date": "2026-12-04",
-    "weekday": "Fre",
-    "weekdayLong": "fredag"
+    "date": "2026-12-06",
+    "weekday": "Sön",
+    "weekdayLong": "söndag"
   },
   "weather": {
     "location": "Pershagen / Södertälje",
     "lat": 59.05,
     "lon": 17.66,
     "source": "Open-Meteo",
-    "updated": "2026-12-04T06:51:58+01:00",
+    "updated": "2026-12-06T10:55:59+01:00",
     "days": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-07",
         "weekday": "Mån",
         "tempMax": 3,
-        "tempMin": 1,
-        "summary": "Duggregn",
-        "icon": "🌦️",
-        "precipMm": 1,
-        "weatherCode": 53
+        "tempMin": 0,
+        "summary": "Mulet",
+        "icon": "☁️",
+        "precipMm": 0,
+        "weatherCode": 3
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-08",
         "weekday": "Tis",
-        "tempMax": 5,
-        "tempMin": 1,
-        "summary": "Duggregn",
-        "icon": "🌦️",
-        "precipMm": 1.3,
-        "weatherCode": 53
+        "tempMax": 2,
+        "tempMin": -2,
+        "summary": "Klart",
+        "icon": "☀️",
+        "precipMm": 0,
+        "weatherCode": 0
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-09",
         "weekday": "Ons",
-        "tempMax": 7,
-        "tempMin": 4,
-        "summary": "Lätt regn",
-        "icon": "🌦️",
-        "precipMm": 6.7,
-        "weatherCode": 61
+        "tempMax": 1,
+        "tempMin": -4,
+        "summary": "Snöfall",
+        "icon": "🌨️",
+        "precipMm": 0.3,
+        "weatherCode": 73
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-10",
         "weekday": "Tor",
-        "tempMax": 7,
-        "tempMin": 1,
-        "summary": "Mulet",
-        "icon": "☁️",
-        "precipMm": 0,
-        "weatherCode": 3
+        "tempMax": 1,
+        "tempMin": -9,
+        "summary": "Ymnigt snöfall",
+        "icon": "❄️",
+        "precipMm": 9.9,
+        "weatherCode": 75
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "weekday": "Fre",
-        "tempMax": 3,
-        "tempMin": 0,
-        "summary": "Mulet",
-        "icon": "☁️",
-        "precipMm": 0,
-        "weatherCode": 3
+        "tempMax": 1,
+        "tempMin": -9,
+        "summary": "Snöbyar",
+        "icon": "🌨️",
+        "precipMm": 4.5,
+        "weatherCode": 85
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "weekday": "Lör",
-        "tempMax": 4,
-        "tempMin": 0,
-        "summary": "Mulet",
-        "icon": "☁️",
-        "precipMm": 0,
-        "weatherCode": 3
+        "tempMax": -2,
+        "tempMin": -4,
+        "summary": "Lätt snöfall",
+        "icon": "🌨️",
+        "precipMm": 0.6,
+        "weatherCode": 71
       },
       {
-        "date": "2026-12-06",
+        "date": "2026-12-13",
         "weekday": "Sön",
-        "tempMax": 5,
-        "tempMin": -1,
+        "tempMax": -3,
+        "tempMin": -5,
         "summary": "Mulet",
         "icon": "☁️",
         "precipMm": 0,
@@ -97,42 +97,43 @@
   },
   "homeMeals": {
     "source": "Veckans Matsedel",
-    "status": "ok",
+    "status": "pending",
+    "note": "Väntar på meny från Veckans Matsedel.",
     "days": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-07",
         "weekday": "Mån",
-        "meal": "Spaghetti med köttfärssås"
+        "meal": ""
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-08",
         "weekday": "Tis",
-        "meal": "Fiskgratäng med sej och räkor, med potatismos"
+        "meal": ""
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-09",
         "weekday": "Ons",
-        "meal": "Pitabröd med gyroskryddad kyckling, tzatziki och grönsaker"
+        "meal": ""
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-10",
         "weekday": "Tor",
-        "meal": "Krämig tomatsoppa med grillade ostmackor"
+        "meal": ""
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "weekday": "Fre",
-        "meal": "Tacos"
+        "meal": ""
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "weekday": "Lör",
-        "meal": "Egen pizza"
+        "meal": ""
       },
       {
-        "date": "2026-12-06",
+        "date": "2026-12-13",
         "weekday": "Sön",
-        "meal": "Ugnsbakade revbensspjäll med klyftpotatis, majs och BBQ-sås"
+        "meal": ""
       }
     ]
   },
@@ -140,39 +141,39 @@
     "status": "ok",
     "school": "Pershagens grundskola",
     "source": "skolmaten.se",
-    "fetchedAt": "2026-11-29T10:56:01+01:00",
-    "note": "Södertälje kommun · Pershagens grundskola (v.49).",
+    "fetchedAt": "2026-12-06T10:55:59+01:00",
+    "note": "Södertälje kommun · Pershagens grundskola (v.50).",
     "days": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-07",
         "weekday": "Mån",
-        "meal": "Köttfärssås serverar med spagetti / Veg-bolognese serveras med spagetti"
+        "meal": "Korvstroganoff med ris / Vegetarisk Korvstroganoff med korn"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-08",
         "weekday": "Tis",
-        "meal": "Wokade nudlar med grönsaker, kryddiga bites & sojasås / Grönsaksbiffar med matvete och vitlökssås"
+        "meal": "Pastabuffé med 2 olika såser, oliver, kronärtskocka, soltorkad tomat och riven ost"
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-09",
         "weekday": "Ons",
-        "meal": "Pankopanerad fisk med kokt potatis och ranchdressing / Tortellini med spenat och ricotta serveras med tomatsås"
+        "meal": "Fiskgratäng med röd curry och kokosmjölk serveras med basmati ris / Bondomelett med tomatsallad"
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-10",
         "weekday": "Tor",
-        "meal": "Mexikansk soppa med nybakat bröd och pålägg / Grön ärtsoppa med pesto"
+        "meal": "NOBEL DAG"
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "weekday": "Fre",
-        "meal": "Köttfärslimpa med potatismos och gräddsås råröda lingon / Vegetariska vårrullar med ris och sweet chilisås"
+        "meal": "Lucia / Risgryngröt med vörtbröd, leverpastej, mandarin"
       }
     ]
   },
   "events": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "time": "17:00",
       "end": "18:30",
       "title": "Nils innebandy – Pershagen",
@@ -181,46 +182,34 @@
       "source": "family14584848341888094170@group.calendar.google.com"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "time": "14:00",
       "end": "15:00",
       "title": "Kyrkis",
       "who": "Familj",
       "cal": "Ebba",
-      "source": "ebbabjorneman2015@gmail.com",
-      "flag": "krock"
+      "source": "ebbabjorneman2015@gmail.com"
     },
     {
-      "date": "2026-12-02",
-      "time": "14:45",
-      "end": "17:55",
-      "title": "Klipp och sling",
-      "who": "Familj",
-      "cal": "Ebba",
-      "source": "ebbabjorneman2015@gmail.com",
-      "flag": "krock"
-    },
-    {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "time": "17:00",
       "end": "18:30",
       "title": "Nils innebandy – Östertälje",
       "who": "Nils",
       "cal": "Family",
-      "source": "family14584848341888094170@group.calendar.google.com",
-      "flag": "krock"
+      "source": "family14584848341888094170@group.calendar.google.com"
     },
     {
-      "date": "2026-12-03",
-      "time": "08:00",
-      "end": "11:30",
-      "title": "Hemstäd",
+      "date": "2026-12-10",
+      "time": "14:30",
+      "end": "16:00",
+      "title": "Drop in fika på förskolan & Lucia",
       "who": "Familj",
       "cal": "Ebba",
       "source": "ebbabjorneman2015@gmail.com"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "time": "18:00",
       "end": "19:30",
       "title": "Nils fotboll",
@@ -229,56 +218,44 @@
       "source": "ebbabjorneman2015@gmail.com"
     },
     {
-      "date": "2026-12-04",
-      "time": "16:00",
-      "end": "22:00",
-      "title": "Kalle Julbord – Linköping – Öster Malma",
-      "who": "Kalle",
-      "cal": "Kalle",
-      "source": "kallehedengren@gmail.com"
+      "date": "2026-12-11",
+      "time": "",
+      "end": "",
+      "title": "Lucia tåg Edvin",
+      "who": "Edvin",
+      "cal": "Ebba",
+      "source": "ebbabjorneman2015@gmail.com",
+      "allDay": true
     },
     {
-      "date": "2026-12-05",
-      "time": "11:00",
-      "end": "14:00",
-      "title": "Öppet hus Mälardalenstekniska",
+      "date": "2026-12-11",
+      "time": "08:00",
+      "end": "09:00",
+      "title": "Förskolan stängd",
       "who": "Familj",
+      "cal": "Ebba",
+      "source": "ebbabjorneman2015@gmail.com"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:00",
+      "end": "13:00",
+      "title": "Sammandrag Nils – Mölnbo",
+      "who": "Nils",
       "cal": "Family",
       "source": "family14584848341888094170@group.calendar.google.com"
     },
     {
-      "date": "2026-12-05",
-      "time": "",
-      "end": "",
-      "title": "Pizza o pepparkakor hos oss",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "end": "14:00",
+      "title": "Kyrkis gudstjänst",
       "who": "Familj",
       "cal": "Ebba",
-      "source": "ebbabjorneman2015@gmail.com",
-      "allDay": true
+      "source": "ebbabjorneman2015@gmail.com"
     }
   ],
-  "alerts": [
-    {
-      "type": "krock",
-      "text": "Krock Ons 2/12: Kyrkis (Familj, Ons 14:00–15:00) överlappar med Klipp och sling (Familj, Ons 14:45–17:55).",
-      "date": "2026-12-02",
-      "times": "14:00 / 14:45",
-      "titles": [
-        "Kyrkis",
-        "Klipp och sling"
-      ]
-    },
-    {
-      "type": "krock",
-      "text": "Krock Ons 2/12: Klipp och sling (Familj, Ons 14:45–17:55) överlappar med Nils innebandy – Östertälje (Nils, Ons 17:00–18:30).",
-      "date": "2026-12-02",
-      "times": "14:45 / 17:00",
-      "titles": [
-        "Klipp och sling",
-        "Nils innebandy – Östertälje"
-      ]
-    }
-  ],
+  "alerts": [],
   "calendarsSynced": [
     "family14584848341888094170@group.calendar.google.com",
     "kallehedengren@gmail.com",
@@ -287,199 +264,199 @@
   "spotPrice": {
     "area": "SE3",
     "source": "elprisetjustnu.se",
-    "updated": "2026-12-04T06:51:58+01:00",
+    "updated": "2026-12-06T10:55:59+01:00",
     "unit": "SEK/kWh",
     "today": {
-      "date": "2026-12-04",
-      "min": 1.71945,
-      "max": 5.68069,
-      "mean": 3.38531,
+      "date": "2026-12-06",
+      "min": 1.23564,
+      "max": 2.23818,
+      "mean": 1.6372034375000002,
       "cheapest": [
         {
-          "start": "22:00",
-          "end": "00:00",
-          "price": 1.91013
+          "start": "06:00",
+          "end": "08:00",
+          "price": 1.38113875
         },
         {
           "start": "03:00",
           "end": "05:00",
-          "price": 1.96712
+          "price": 1.41668125
         }
       ],
       "hours": [
         {
           "hour": 0,
           "label": "00:00",
-          "mean": 2.06628,
-          "min": 1.84156,
-          "max": 2.24931
+          "mean": 1.4187850000000002,
+          "min": 1.23564,
+          "max": 1.55334
         },
         {
           "hour": 1,
           "label": "01:00",
-          "mean": 2.09575,
-          "min": 2.05122,
-          "max": 2.13248
+          "mean": 1.4494575,
+          "min": 1.40651,
+          "max": 1.5584
         },
         {
           "hour": 2,
           "label": "02:00",
-          "mean": 2.00161,
-          "min": 1.94605,
-          "max": 2.03337
+          "mean": 1.4688374999999998,
+          "min": 1.43606,
+          "max": 1.51504
         },
         {
           "hour": 3,
           "label": "03:00",
-          "mean": 1.96912,
-          "min": 1.80935,
-          "max": 2.27434
+          "mean": 1.41334,
+          "min": 1.39843,
+          "max": 1.44437
         },
         {
           "hour": 4,
           "label": "04:00",
-          "mean": 1.96511,
-          "min": 1.85178,
-          "max": 2.0281
+          "mean": 1.4200225,
+          "min": 1.40573,
+          "max": 1.4401
         },
         {
           "hour": 5,
           "label": "05:00",
-          "mean": 2.13885,
-          "min": 1.7318,
-          "max": 2.80017
+          "mean": 1.4229475,
+          "min": 1.41292,
+          "max": 1.43314
         },
         {
           "hour": 6,
           "label": "06:00",
-          "mean": 3.01614,
-          "min": 1.81564,
-          "max": 4.24441
+          "mean": 1.370285,
+          "min": 1.34765,
+          "max": 1.38629
         },
         {
           "hour": 7,
           "label": "07:00",
-          "mean": 4.6607,
-          "min": 3.19366,
-          "max": 5.68069
+          "mean": 1.3919925000000002,
+          "min": 1.37045,
+          "max": 1.4328
         },
         {
           "hour": 8,
           "label": "08:00",
-          "mean": 5.2987,
-          "min": 5.01323,
-          "max": 5.44129
+          "mean": 1.478835,
+          "min": 1.43494,
+          "max": 1.51762
         },
         {
           "hour": 9,
           "label": "09:00",
-          "mean": 4.7944,
-          "min": 4.33431,
-          "max": 5.1212
+          "mean": 1.53933,
+          "min": 1.52919,
+          "max": 1.54941
         },
         {
           "hour": 10,
           "label": "10:00",
-          "mean": 4.5594,
-          "min": 4.29189,
-          "max": 4.80772
+          "mean": 1.5284075,
+          "min": 1.51549,
+          "max": 1.55357
         },
         {
           "hour": 11,
           "label": "11:00",
-          "mean": 4.09332,
-          "min": 3.75967,
-          "max": 4.4736
+          "mean": 1.5387974999999998,
+          "min": 1.53178,
+          "max": 1.54166
         },
         {
           "hour": 12,
           "label": "12:00",
-          "mean": 3.72028,
-          "min": 3.34619,
-          "max": 4.21344
+          "mean": 1.54523,
+          "min": 1.53492,
+          "max": 1.55391
         },
         {
           "hour": 13,
           "label": "13:00",
-          "mean": 3.95364,
-          "min": 3.75316,
-          "max": 4.22253
+          "mean": 1.57556,
+          "min": 1.542,
+          "max": 1.61266
         },
         {
           "hour": 14,
           "label": "14:00",
-          "mean": 4.15031,
-          "min": 3.9269,
-          "max": 4.37057
+          "mean": 1.6187825,
+          "min": 1.50088,
+          "max": 1.7277
         },
         {
           "hour": 15,
           "label": "15:00",
-          "mean": 4.46625,
-          "min": 4.31523,
-          "max": 4.5534
+          "mean": 1.8038124999999998,
+          "min": 1.66996,
+          "max": 1.92475
         },
         {
           "hour": 16,
           "label": "16:00",
-          "mean": 4.65747,
-          "min": 4.29582,
-          "max": 5.0561
+          "mean": 2.01861,
+          "min": 1.86431,
+          "max": 2.21796
         },
         {
           "hour": 17,
           "label": "17:00",
-          "mean": 4.56061,
-          "min": 4.40659,
-          "max": 4.97799
+          "mean": 2.0992675,
+          "min": 2.03023,
+          "max": 2.23818
         },
         {
           "hour": 18,
           "label": "18:00",
-          "mean": 4.30468,
-          "min": 3.99985,
-          "max": 4.51546
+          "mean": 2.04922,
+          "min": 1.99799,
+          "max": 2.17392
         },
         {
           "hour": 19,
           "label": "19:00",
-          "mean": 3.8271,
-          "min": 3.17122,
-          "max": 4.4901
+          "mean": 1.9935,
+          "min": 1.9644,
+          "max": 2.02215
         },
         {
           "hour": 20,
           "label": "20:00",
-          "mean": 2.87486,
-          "min": 2.22776,
-          "max": 3.72903
+          "mean": 1.966395,
+          "min": 1.907,
+          "max": 2.04596
         },
         {
           "hour": 21,
           "label": "21:00",
-          "mean": 2.25265,
-          "min": 1.93326,
-          "max": 2.60375
+          "mean": 1.8248149999999999,
+          "min": 1.73837,
+          "max": 1.89879
         },
         {
           "hour": 22,
           "label": "22:00",
-          "mean": 2.01009,
-          "min": 1.84033,
-          "max": 2.23708
+          "mean": 1.7359875,
+          "min": 1.63974,
+          "max": 1.82173
         },
         {
           "hour": 23,
           "label": "23:00",
-          "mean": 1.81017,
-          "min": 1.71945,
-          "max": 1.97333
+          "mean": 1.620665,
+          "min": 1.57143,
+          "max": 1.69085
         }
       ],
-      "current": 3.01614
+      "current": 1.5284075
     },
     "tomorrow": {
-      "date": "2026-12-05",
+      "date": "2026-12-07",
       "available": false,
       "note": "Morgondagens priser publiceras ca 13:00"
     }
