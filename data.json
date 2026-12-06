@@ -97,43 +97,43 @@
   },
   "homeMeals": {
     "source": "Veckans Matsedel",
-    "status": "pending",
-    "note": "Väntar på meny från Veckans Matsedel.",
+    "status": "ok",
+    "note": "",
     "days": [
       {
         "date": "2026-12-07",
         "weekday": "Mån",
-        "meal": ""
+        "meal": "Fläskschnitzel med stekt potatis och ärtor"
       },
       {
         "date": "2026-12-08",
         "weekday": "Tis",
-        "meal": ""
+        "meal": "Ugnsbakad lax med citron och dill, kokt potatis, broccoli och gräddfilssås"
       },
       {
         "date": "2026-12-09",
         "weekday": "Ons",
-        "meal": ""
+        "meal": "Stekt ris med kyckling, ägg och grönsaker"
       },
       {
         "date": "2026-12-10",
         "weekday": "Tor",
-        "meal": ""
+        "meal": "Tortellini med krämig skinksås och spenat"
       },
       {
         "date": "2026-12-11",
         "weekday": "Fre",
-        "meal": ""
+        "meal": "Tacos"
       },
       {
         "date": "2026-12-12",
         "weekday": "Lör",
-        "meal": ""
+        "meal": "Egen pizza"
       },
       {
         "date": "2026-12-13",
         "weekday": "Sön",
-        "meal": ""
+        "meal": "Lasagne med sallad"
       }
     ]
   },
