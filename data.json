@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:45:42+01:00",
+  "updated": "2026-12-10T06:51:25+01:00",
   "weekLabel": "v. 50 · 7–13 december 2026",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
@@ -12,16 +12,16 @@
     "Maj"
   ],
   "today": {
-    "date": "2026-12-09",
-    "weekday": "Ons",
-    "weekdayLong": "onsdag"
+    "date": "2026-12-10",
+    "weekday": "Tor",
+    "weekdayLong": "torsdag"
   },
   "weather": {
     "location": "Pershagen / Södertälje",
     "lat": 59.05,
     "lon": 17.66,
     "source": "Open-Meteo",
-    "updated": "2026-12-09T06:45:42+01:00",
+    "updated": "2026-12-10T06:51:25+01:00",
     "days": [
       {
         "date": "2026-12-07",
@@ -46,8 +46,8 @@
       {
         "date": "2026-12-09",
         "weekday": "Ons",
-        "tempMax": 1,
-        "tempMin": -4,
+        "tempMax": 0,
+        "tempMin": -5,
         "summary": "Mulet",
         "icon": "☁️",
         "precipMm": 0,
@@ -57,41 +57,41 @@
         "date": "2026-12-10",
         "weekday": "Tor",
         "tempMax": 1,
-        "tempMin": -2,
-        "summary": "Lätt regn",
-        "icon": "🌦️",
-        "precipMm": 8.6,
-        "weatherCode": 61
+        "tempMin": -1,
+        "summary": "Snöfall",
+        "icon": "🌨️",
+        "precipMm": 10.1,
+        "weatherCode": 73
       },
       {
         "date": "2026-12-11",
         "weekday": "Fre",
         "tempMax": 1,
-        "tempMin": -2,
-        "summary": "Snöbyar",
+        "tempMin": -1,
+        "summary": "Snöfall",
         "icon": "🌨️",
-        "precipMm": 2.2,
-        "weatherCode": 85
+        "precipMm": 2.8,
+        "weatherCode": 73
       },
       {
         "date": "2026-12-12",
         "weekday": "Lör",
         "tempMax": 0,
-        "tempMin": -3,
-        "summary": "Snöfall",
+        "tempMin": -2,
+        "summary": "Lätt snöfall",
         "icon": "🌨️",
-        "precipMm": 1.1,
-        "weatherCode": 73
+        "precipMm": 0.9,
+        "weatherCode": 71
       },
       {
         "date": "2026-12-13",
         "weekday": "Sön",
         "tempMax": -2,
         "tempMin": -3,
-        "summary": "Lätt snöfall",
-        "icon": "🌨️",
-        "precipMm": 1.2,
-        "weatherCode": 71
+        "summary": "Mulet",
+        "icon": "☁️",
+        "precipMm": 0,
+        "weatherCode": 3
       }
     ]
   },
@@ -282,199 +282,199 @@
   "spotPrice": {
     "area": "SE3",
     "source": "elprisetjustnu.se",
-    "updated": "2026-12-09T06:45:42+01:00",
+    "updated": "2026-12-10T06:51:25+01:00",
     "unit": "SEK/kWh",
     "today": {
-      "date": "2026-12-09",
-      "min": 1.20674,
-      "max": 2.88085,
-      "mean": 2.11536,
+      "date": "2026-12-10",
+      "min": 1.08151,
+      "max": 1.77936,
+      "mean": 1.48975,
       "cheapest": [
         {
-          "start": "22:00",
-          "end": "00:00",
-          "price": 1.3793
+          "start": "03:00",
+          "end": "05:00",
+          "price": 1.12338
         },
         {
-          "start": "21:00",
-          "end": "23:00",
-          "price": 1.492
+          "start": "02:00",
+          "end": "04:00",
+          "price": 1.17036
         }
       ],
       "hours": [
         {
           "hour": 0,
           "label": "00:00",
-          "mean": 1.62078,
-          "min": 1.57446,
-          "max": 1.65872
+          "mean": 1.38745,
+          "min": 1.24692,
+          "max": 1.50015
         },
         {
           "hour": 1,
           "label": "01:00",
-          "mean": 1.63653,
-          "min": 1.61086,
-          "max": 1.68512
+          "mean": 1.27787,
+          "min": 1.1862,
+          "max": 1.40075
         },
         {
           "hour": 2,
           "label": "02:00",
-          "mean": 1.66195,
-          "min": 1.60176,
-          "max": 1.69961
+          "mean": 1.21783,
+          "min": 1.15528,
+          "max": 1.26469
         },
         {
           "hour": 3,
           "label": "03:00",
-          "mean": 1.60384,
-          "min": 1.54199,
-          "max": 1.66096
+          "mean": 1.12289,
+          "min": 1.09422,
+          "max": 1.13773
         },
         {
           "hour": 4,
           "label": "04:00",
-          "mean": 1.62684,
-          "min": 1.57839,
-          "max": 1.66669
+          "mean": 1.12388,
+          "min": 1.08151,
+          "max": 1.16573
         },
         {
           "hour": 5,
           "label": "05:00",
-          "mean": 1.76345,
-          "min": 1.6868,
-          "max": 1.84982
+          "mean": 1.2246,
+          "min": 1.11086,
+          "max": 1.33171
         },
         {
           "hour": 6,
           "label": "06:00",
-          "mean": 2.16468,
-          "min": 1.80533,
-          "max": 2.56975
+          "mean": 1.38855,
+          "min": 1.2585,
+          "max": 1.53535
         },
         {
           "hour": 7,
           "label": "07:00",
-          "mean": 2.70039,
-          "min": 2.46089,
-          "max": 2.83636
+          "mean": 1.60146,
+          "min": 1.52882,
+          "max": 1.6533
         },
         {
           "hour": 8,
           "label": "08:00",
-          "mean": 2.75491,
-          "min": 2.72783,
-          "max": 2.79389
+          "mean": 1.70697,
+          "min": 1.68726,
+          "max": 1.72898
         },
         {
           "hour": 9,
           "label": "09:00",
-          "mean": 2.80729,
-          "min": 2.73794,
-          "max": 2.86905
+          "mean": 1.73393,
+          "min": 1.68423,
+          "max": 1.77936
         },
         {
           "hour": 10,
           "label": "10:00",
-          "mean": 2.83726,
-          "min": 2.80535,
-          "max": 2.88085
+          "mean": 1.635,
+          "min": 1.59798,
+          "max": 1.69671
         },
         {
           "hour": 11,
           "label": "11:00",
-          "mean": 2.76496,
-          "min": 2.74064,
-          "max": 2.80771
+          "mean": 1.59278,
+          "min": 1.58527,
+          "max": 1.60416
         },
         {
           "hour": 12,
           "label": "12:00",
-          "mean": 2.78729,
-          "min": 2.76861,
-          "max": 2.80344
+          "mean": 1.54906,
+          "min": 1.54513,
+          "max": 1.55592
         },
         {
           "hour": 13,
           "label": "13:00",
-          "mean": 2.75249,
-          "min": 2.72749,
-          "max": 2.77883
+          "mean": 1.52579,
+          "min": 1.49115,
+          "max": 1.56559
         },
         {
           "hour": 14,
           "label": "14:00",
-          "mean": 2.70502,
-          "min": 2.66132,
-          "max": 2.72772
+          "mean": 1.59005,
+          "min": 1.57425,
+          "max": 1.59809
         },
         {
           "hour": 15,
           "label": "15:00",
-          "mean": 2.60287,
-          "min": 2.47167,
-          "max": 2.7412
+          "mean": 1.61386,
+          "min": 1.5837,
+          "max": 1.65521
         },
         {
           "hour": 16,
           "label": "16:00",
-          "mean": 2.5124,
-          "min": 2.47167,
-          "max": 2.62053
+          "mean": 1.65145,
+          "min": 1.63048,
+          "max": 1.68659
         },
         {
           "hour": 17,
           "label": "17:00",
-          "mean": 2.08943,
-          "min": 1.85375,
-          "max": 2.2645
+          "mean": 1.67849,
+          "min": 1.66972,
+          "max": 1.684
         },
         {
           "hour": 18,
           "label": "18:00",
-          "mean": 1.85162,
-          "min": 1.59928,
-          "max": 2.24709
+          "mean": 1.67799,
+          "min": 1.67062,
+          "max": 1.68614
         },
         {
           "hour": 19,
           "label": "19:00",
-          "mean": 1.64782,
-          "min": 1.5712,
-          "max": 1.85623
+          "mean": 1.62612,
+          "min": 1.59033,
+          "max": 1.65611
         },
         {
           "hour": 20,
           "label": "20:00",
-          "mean": 1.59552,
-          "min": 1.55996,
-          "max": 1.65254
+          "mean": 1.5616,
+          "min": 1.50791,
+          "max": 1.59404
         },
         {
           "hour": 21,
           "label": "21:00",
-          "mean": 1.52278,
-          "min": 1.46053,
-          "max": 1.55199
+          "mean": 1.4925,
+          "min": 1.39985,
+          "max": 1.56829
         },
         {
           "hour": 22,
           "label": "22:00",
-          "mean": 1.46121,
-          "min": 1.37436,
-          "max": 1.51435
+          "mean": 1.40623,
+          "min": 1.34362,
+          "max": 1.46181
         },
         {
           "hour": 23,
           "label": "23:00",
-          "mean": 1.29738,
-          "min": 1.20674,
-          "max": 1.39515
+          "mean": 1.36769,
+          "min": 1.33114,
+          "max": 1.39468
         }
       ],
-      "current": 2.16468
+      "current": 1.38855
     },
     "tomorrow": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "available": false,
       "note": "Morgondagens priser publiceras ca 13:00"
     }
