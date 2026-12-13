@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:58:00+01:00",
+  "updated": "2026-12-13T11:07:39+01:00",
   "weekLabel": "v. 51 · 14–20 december 2026",
   "weekStart": "2026-12-14",
   "weekEnd": "2026-12-20",
@@ -97,43 +97,43 @@
   },
   "homeMeals": {
     "source": "Veckans Matsedel",
-    "status": "pending",
-    "note": "Väntar på meny från Veckans Matsedel.",
+    "status": "ok",
+    "note": "",
     "days": [
       {
         "date": "2026-12-14",
         "weekday": "Mån",
-        "meal": ""
+        "meal": "Köttbullar med makaroner, brunsås och gurka"
       },
       {
         "date": "2026-12-15",
         "weekday": "Tis",
-        "meal": ""
+        "meal": "Krämig laxpasta med citron och spenat"
       },
       {
         "date": "2026-12-16",
         "weekday": "Ons",
-        "meal": ""
+        "meal": "Mild kycklinggryta med paprika, crème fraiche och ris"
       },
       {
         "date": "2026-12-17",
         "weekday": "Tor",
-        "meal": ""
+        "meal": "Bakad potatis med räkröra och skinkröra"
       },
       {
         "date": "2026-12-18",
         "weekday": "Fre",
-        "meal": ""
+        "meal": "Tacos"
       },
       {
         "date": "2026-12-19",
         "weekday": "Lör",
-        "meal": ""
+        "meal": "Egen pizza"
       },
       {
         "date": "2026-12-20",
         "weekday": "Sön",
-        "meal": ""
+        "meal": "Ugnsstekt flintastek med potatisgratäng och sås"
       }
     ]
   },
