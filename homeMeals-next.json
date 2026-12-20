@@ -1,41 +1,41 @@
 {
-  "week": 51,
-  "range": "14–20 december 2026",
+  "week": 52,
+  "range": "21–27 december 2026",
   "meals": [
     {
       "day": "Måndag",
-      "date": "2026-12-14",
-      "meal": "Köttbullar med makaroner, brunsås och gurka"
+      "date": "2026-12-21",
+      "meal": "Panerad torsk- eller sejfilé med potatismos, gröna ärtor och remouladsås"
     },
     {
       "day": "Tisdag",
-      "date": "2026-12-15",
-      "meal": "Krämig laxpasta med citron och spenat"
+      "date": "2026-12-22",
+      "meal": "Kycklingwok med äggnudlar, morötter, paprika och mild teriyaki/sojasås"
     },
     {
       "day": "Onsdag",
-      "date": "2026-12-16",
-      "meal": "Mild kycklinggryta med paprika, crème fraiche och ris"
+      "date": "2026-12-23",
+      "meal": "Risgrynsgröt med kanel och varma julskinkemackor med senap"
     },
     {
       "day": "Torsdag",
-      "date": "2026-12-17",
-      "meal": "Bakad potatis med räkröra och skinkröra"
+      "date": "2026-12-24",
+      "meal": "Klassiskt julbord"
     },
     {
       "day": "Fredag",
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "meal": "Tacos"
     },
     {
       "day": "Lördag",
-      "date": "2026-12-19",
+      "date": "2026-12-26",
       "meal": "Egen pizza"
     },
     {
       "day": "Söndag",
-      "date": "2026-12-20",
-      "meal": "Ugnsstekt flintastek med potatisgratäng och sås"
+      "date": "2026-12-27",
+      "meal": "Krämig lasagne med vitkåls- och morotssallad"
     }
   ]
 }
