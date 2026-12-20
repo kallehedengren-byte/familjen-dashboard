@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T06:49:34+01:00",
-  "weekLabel": "v. 51 · 14–20 december 2026",
-  "weekStart": "2026-12-14",
-  "weekEnd": "2026-12-20",
+  "updated": "2026-12-20T10:51:56+01:00",
+  "weekLabel": "v. 52 · 21–27 december 2026",
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-27",
   "timezone": "Europe/Stockholm",
   "family": [
     "Kalle",
@@ -12,280 +12,213 @@
     "Maj"
   ],
   "today": {
-    "date": "2026-12-18",
-    "weekday": "Fre",
-    "weekdayLong": "fredag"
+    "date": "2026-12-21",
+    "weekday": "Mån",
+    "weekdayLong": "måndag"
   },
   "weather": {
     "location": "Pershagen / Södertälje",
     "lat": 59.05,
     "lon": 17.66,
-    "source": "Open-Meteo",
-    "updated": "2026-12-18T06:49:34+01:00",
+    "source": "MET Norway (yr.no)",
+    "updated": "2026-12-20T10:51:56+01:00",
     "days": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "weekday": "Mån",
-        "tempMax": -1,
-        "tempMin": -3,
+        "tempMax": 5,
+        "tempMin": 3,
+        "summary": "Kraftigt regn",
+        "icon": "🌧️",
+        "precipMm": 16
+      },
+      {
+        "date": "2026-12-22",
+        "weekday": "Tis",
+        "tempMax": 3,
+        "tempMin": 1,
         "summary": "Mulet",
         "icon": "☁️",
-        "precipMm": 0,
-        "weatherCode": 3
+        "precipMm": 0
       },
       {
-        "date": "2026-12-15",
-        "weekday": "Tis",
-        "tempMax": 2,
-        "tempMin": -3,
-        "summary": "Kraftigt duggregn",
-        "icon": "🌧️",
-        "precipMm": 2.9,
-        "weatherCode": 55
-      },
-      {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "weekday": "Ons",
-        "tempMax": 7,
+        "tempMax": 3,
         "tempMin": 2,
-        "summary": "Lätt regn",
-        "icon": "🌦️",
-        "precipMm": 4.1,
-        "weatherCode": 61
+        "summary": "Mulet",
+        "icon": "☁️",
+        "precipMm": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-24",
         "weekday": "Tor",
-        "tempMax": 7,
+        "tempMax": 4,
         "tempMin": 3,
-        "summary": "Duggregn",
-        "icon": "🌦️",
-        "precipMm": 1.3,
-        "weatherCode": 53
+        "summary": "Mulet",
+        "icon": "☁️",
+        "precipMm": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-25",
         "weekday": "Fre",
         "tempMax": 4,
         "tempMin": 3,
         "summary": "Mulet",
         "icon": "☁️",
-        "precipMm": 0,
-        "weatherCode": 3
+        "precipMm": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-26",
         "weekday": "Lör",
-        "tempMax": 5,
-        "tempMin": 3,
-        "summary": "Duggregn",
-        "icon": "🌦️",
-        "precipMm": 2.3,
-        "weatherCode": 53
+        "tempMax": 6,
+        "tempMin": 4,
+        "summary": "Mulet",
+        "icon": "☁️",
+        "precipMm": 2.1
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-27",
         "weekday": "Sön",
         "tempMax": 4,
         "tempMin": 3,
-        "summary": "Lätt duggregn",
+        "summary": "Lätt regn",
         "icon": "🌦️",
-        "precipMm": 0.2,
-        "weatherCode": 51
+        "precipMm": 2.6
       }
     ]
   },
   "homeMeals": {
     "source": "Veckans Matsedel",
-    "status": "ok",
+    "status": "pending",
+    "note": "Hemmamenyn för v.52 är beställd från Veckans Matsedel och läggs in när den kommer.",
     "days": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "weekday": "Mån",
-        "meal": "Köttbullar med makaroner, brunsås och gurka"
+        "meal": "Väntar på meny"
       },
       {
-        "date": "2026-12-15",
+        "date": "2026-12-22",
         "weekday": "Tis",
-        "meal": "Krämig laxpasta med citron och spenat"
+        "meal": "Väntar på meny"
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "weekday": "Ons",
-        "meal": "Mild kycklinggryta med paprika, crème fraiche och ris"
+        "meal": "Väntar på meny"
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-24",
         "weekday": "Tor",
-        "meal": "Bakad potatis med räkröra och skinkröra"
+        "meal": "Väntar på meny"
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-25",
         "weekday": "Fre",
-        "meal": "Tacos"
+        "meal": "Väntar på meny"
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-26",
         "weekday": "Lör",
-        "meal": "Egen pizza"
+        "meal": "Väntar på meny"
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-27",
         "weekday": "Sön",
-        "meal": "Ugnsstekt flintastek med potatisgratäng och sås"
+        "meal": "Väntar på meny"
       }
     ]
   },
   "schoolMeals": {
-    "status": "missing",
+    "status": "holiday",
     "school": "Pershagens grundskola",
-    "source": "skolmaten.se",
-    "fetchedAt": "2026-12-13T11:18:40+01:00",
-    "note": "Skolmatsedel för denna vecka saknas eller är inaktuell (uppdateras i regel på söndag).",
+    "source": "skolmaten.se / Södertälje kommun läsårstider",
+    "fetchedAt": "2026-12-20T10:51:56+01:00",
+    "note": "Jullov – skolavslutning var 18 december, vårterminen startar 12 januari 2027.",
     "days": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "weekday": "Mån",
-        "meal": "Pasta Carbonara Pasta med champinjonsås"
+        "meal": "Jullov – ingen skolmat"
       },
       {
-        "date": "2026-12-15",
+        "date": "2026-12-22",
         "weekday": "Tis",
-        "meal": "Vegetariska nuggets med currymajonäs och bulgur Svamprisotto med spenat & zucchini"
+        "meal": "Jullov – ingen skolmat"
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-23",
         "weekday": "Ons",
-        "meal": "JULBUFFÈ"
+        "meal": "Jullov – ingen skolmat"
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-24",
         "weekday": "Tor",
-        "meal": "Krämig tomatsoppa med risoni och nybakt bröd Sparrissoppa med gremolata"
+        "meal": "Jullov – ingen skolmat"
+      },
+      {
+        "date": "2026-12-25",
+        "weekday": "Fre",
+        "meal": "Jullov – ingen skolmat"
       }
     ]
   },
   "events": [
     {
-      "date": "2026-12-14",
-      "time": "17:00",
-      "end": "18:30",
-      "title": "Nils innebandy – Pershagen",
-      "who": "Nils",
+      "date": "2026-12-21",
+      "time": "08:30",
+      "end": "09:00",
+      "title": "Göra pass – Kalle, Juni, Nils",
+      "who": "Kalle",
       "cal": "Family",
       "source": "family14584848341888094170@group.calendar.google.com"
     },
     {
-      "date": "2026-12-15",
-      "time": "17:00",
-      "end": "19:00",
-      "title": "Julbord Lilla styrbjörn Kalle",
-      "who": "Kalle",
-      "cal": "Kalle",
-      "source": "kallehedengren@gmail.com"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
-      "end": "15:00",
-      "title": "Kyrkis",
+      "date": "2026-12-24",
+      "allDay": true,
+      "time": "",
+      "end": "",
+      "title": "🎄 Julafton",
       "who": "Familj",
-      "cal": "Ebba",
-      "source": "ebbabjorneman2015@gmail.com"
+      "cal": "Helgdag",
+      "source": "sv.swedish#holiday@group.v.calendar.google.com"
     },
     {
-      "date": "2026-12-16",
-      "time": "17:00",
-      "end": "18:30",
-      "title": "Nils innebandy – Östertälje",
-      "who": "Nils",
-      "cal": "Family",
-      "source": "family14584848341888094170@group.calendar.google.com"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "08:00",
-      "end": "11:30",
-      "title": "Hemstäd",
-      "who": "Familj",
-      "cal": "Ebba",
-      "source": "ebbabjorneman2015@gmail.com",
-      "flag": "krock"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "09:55",
-      "end": "10:55",
-      "title": "Biljetter – Viktor Leksell?",
-      "who": "Kalle",
-      "cal": "Kalle",
-      "source": "kallehedengren@gmail.com",
-      "flag": "krock"
-    },
-    {
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "time": "18:00",
       "end": "19:30",
-      "title": "Nils fotboll",
+      "title": "Nils fotboll (på julafton – kolla om den är inställd)",
       "who": "Nils",
       "cal": "Ebba",
       "source": "ebbabjorneman2015@gmail.com"
     },
     {
-      "date": "2026-12-18",
-      "time": "08:00",
-      "end": "09:00",
-      "title": "Julavslutning för alla🥳",
-      "who": "Familj",
-      "cal": "Ebba",
-      "source": "ebbabjorneman2015@gmail.com"
-    },
-    {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
+      "allDay": true,
       "time": "",
       "end": "",
-      "title": "Kalle – Grok prenumeration – Avsluta?",
-      "who": "Kalle",
-      "cal": "Kalle",
-      "source": "kallehedengren@gmail.com",
-      "allDay": true
+      "title": "Juldagen",
+      "who": "Familj",
+      "cal": "Helgdag",
+      "source": "sv.swedish#holiday@group.v.calendar.google.com"
     },
     {
-      "date": "2026-12-19",
-      "time": "09:30",
-      "end": "10:30",
-      "title": "Kalle klippa sig",
-      "who": "Kalle",
-      "cal": "Kalle",
-      "source": "kallehedengren@gmail.com"
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-26",
+      "allDay": true,
       "time": "",
       "end": "",
-      "title": "Baka rullrån",
+      "title": "Annandag jul",
       "who": "Familj",
-      "cal": "Ebba",
-      "source": "ebbabjorneman2015@gmail.com",
-      "allDay": true
+      "cal": "Helgdag",
+      "source": "sv.swedish#holiday@group.v.calendar.google.com"
     }
   ],
-  "alerts": [
-    {
-      "type": "krock",
-      "text": "Krock Tor 17/12: Hemstäd (Familj, Tor 08:00–11:30) överlappar med Biljetter – Viktor Leksell? (Kalle, Tor 09:55–10:55).",
-      "date": "2026-12-17",
-      "times": "08:00 / 09:55",
-      "titles": [
-        "Hemstäd",
-        "Biljetter – Viktor Leksell?"
-      ]
-    }
-  ],
+  "alerts": [],
   "calendarsSynced": [
     "family14584848341888094170@group.calendar.google.com",
-    "kallehedengren@gmail.com",
-    "ebbabjorneman2015@gmail.com"
+    "ebbabjorneman2015@gmail.com",
+    "kallehedengren@gmail.com"
   ],
   "spotPrice": {
     "area": "SE3",
