@@ -1,41 +1,41 @@
 {
-  "week": 52,
-  "range": "21–27 december 2026",
+  "week": 53,
+  "range": "28 december 2026–3 januari 2027",
   "meals": [
     {
       "day": "Måndag",
-      "date": "2026-12-21",
-      "meal": "Panerad torsk- eller sejfilé med potatismos, gröna ärtor och remouladsås"
+      "date": "2026-12-28",
+      "meal": "Mild kyckling tikka masala med ris och naanbröd"
     },
     {
       "day": "Tisdag",
-      "date": "2026-12-22",
-      "meal": "Kycklingwok med äggnudlar, morötter, paprika och mild teriyaki/sojasås"
+      "date": "2026-12-29",
+      "meal": "Laxbiffar med kokt potatis, gurksallad och kall dillsås"
     },
     {
       "day": "Onsdag",
-      "date": "2026-12-23",
-      "meal": "Risgrynsgröt med kanel och varma julskinkemackor med senap"
+      "date": "2026-12-30",
+      "meal": "Shepherd's pie (köttfärsgratäng med potatismos)"
     },
     {
       "day": "Torsdag",
-      "date": "2026-12-24",
-      "meal": "Klassiskt julbord"
+      "date": "2026-12-31",
+      "meal": "Oxfilé med rostad potatis, bearnaise och haricots verts. Till dessert glass med bär"
     },
     {
       "day": "Fredag",
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "meal": "Tacos"
     },
     {
       "day": "Lördag",
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "meal": "Egen pizza"
     },
     {
       "day": "Söndag",
-      "date": "2026-12-27",
-      "meal": "Krämig lasagne med vitkåls- och morotssallad"
+      "date": "2027-01-03",
+      "meal": "Krämig kycklingpaj med broccoli och ost, och en grönsallad"
     }
   ]
 }
