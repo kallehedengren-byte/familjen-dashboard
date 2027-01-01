@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:51:13+01:00",
+  "updated": "2027-01-01T06:52:18+01:00",
   "weekLabel": "v. 53 · 28 december 2026–3 januari 2027",
   "weekStart": "2026-12-28",
   "weekEnd": "2027-01-03",
@@ -21,7 +21,7 @@
     "lat": 59.05,
     "lon": 17.66,
     "source": "Open-Meteo",
-    "updated": "2027-01-01T06:51:13+01:00",
+    "updated": "2027-01-01T06:52:18+01:00",
     "days": [
       {
         "date": "2026-12-28",
@@ -180,7 +180,7 @@
   "spotPrice": {
     "area": "SE3",
     "source": "elprisetjustnu.se",
-    "updated": "2027-01-01T06:51:13+01:00",
+    "updated": "2027-01-01T06:52:18+01:00",
     "unit": "SEK/kWh",
     "today": {
       "date": "2027-01-01",
